@@ -1,0 +1,29 @@
+# Data stays out of this repo. The Seoul link-speed series is not mine to
+# publish, and the README documents the shape needed to supply your own.
+*.csv
+*.xlsx
+*.xls
+Input Data/
+Processed_Data/
+Raw_Data/
+
+# Trained weights: 53 files, 229 MB, reproducible from the notebooks.
+*.h5
+*.hdf5
+*.keras
+*.pb
+models/
+
+# Generated figures — the notebooks keep their outputs, so these are redundant.
+img/
+newimg/
+newnewimg/
+
+# Credentials, in case anything is ever parameterised through a dotenv.
+.env
+.env.*
+!.env.example
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
